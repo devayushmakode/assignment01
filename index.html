@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript Assignment Questions for Interns</h1>
+    <h3>■ Operators </h3>
+    <p> 1. Basic Arithmetic Operators: Write a program to input two numbers and print their sum,
+difference, product, and division result.</p>
+ <p> 2. Comparison Operators: Create a function compareNumbers(a, b) that prints which number is
+greater or if both are equal.</p>
+ <p> 3. Logical Operators: Write a function canVote(age, hasID) that returns true only if age >= 18
+and hasID is true.</p>
+ <p> 4. Ternary Operator: Use a ternary operator to check if a number is even or odd and print 'Even'
+or 'Odd'.</p>
+<h3>■ Iterative Statements</h3>
+<p>5. For Loop - Sum of Numbers: Write a program that prints the sum of numbers from 1 to 5
+using a for loop.</p>
+<p>6. While Loop - Countdown: Write a while loop that prints numbers from 5 down to 1.</p>
+<p>7. For...of Loop - Print Items: Given const colors = ['red', 'green', 'blue'], print each color using a
+for...of loop.</p>
+<p>8. For...in Loop - Print Object: Given const car = { brand: 'Toyota', model: 'Innova', year: 2020 },
+print all keys and their values.</p>
+<p>9. Multiplication Table: Take a number (say 3) and print its multiplication table (3 × 1 to 3 × 10)
+using a loop.</p>
+<p>10. Sum of Odd Numbers: Write a program to calculate the sum of all odd numbers from 1 to
+10.</p>
+<h3>■ Control Statements</h3>
+<p>11. If...Else - Positive or Negative: Write a program that checks if a number is positive,
+negative, or zero.</p>
+<p>12. If...Else If - Student Grade: Write a program that prints a student's grade based on marks:
+A, B, C, or Fail.</p>
+<p>13. Switch - Days of the Week: Write a switch statement that prints the weekday name based
+on a number (1 = Monday, 2 = Tuesday, etc.).</p>
+<p>14. If - Leap Year: Write a program to check whether a given year is a leap year or not.</p>
+<h3>■ Strings & Arrays</h3>
+<p>15. String to Uppercase: Given 'hello world', print it in uppercase using toUpperCase().</p>
+
+ <p>16. Extract Part of a String: Use slice() to extract 'Script' from 'JavaScript' and print it.</p>
+
+<p> 17. Array Methods (Push & Pop): Create an array [5, 10, 15]. Use push() to add 20, pop() to
+remove the last element, and print after each operation.</p>
+
+ <p>18. Manual Array Sum (Without length): Given an array [2, 4, 6, 8, 10], find the total sum using
+a for loop (without using .length).</p>
+<h3>■ Callback & setTimeout </h3>
+<p>19. Simple Callback: Write a function greet(callback) that prints 'Hello' and then calls callback()
+to print 'World'.</p>
+<p>20. setTimeout Example: Use setTimeout() to print 'Welcome to JavaScript' after 3 seconds.</p>
+<script>
+//   1. Basic Arithmetic Operators: Write a program to input two numbers and print their sum,
+// difference, product, and division result.
+// let num1 = 55;
+// let num2 = Number("54");
+
+// let num1 =Number(prompt("Enter num one "))
+// let num2 =Number(prompt("Enter num two "))
+// console.log(`num1 is  ${num1} and num2 is ${num2}`)
+// console.log("Sum =", num1 + num2);
+// console.log("Difference =", num1 - num2);
+// console.log("Product =", num1 * num2);
+// console.log("Division =", num1 / num2);
+
+// 2. Comparison Operators: Create a function compareNumbers(a, b) that prints which number is
+// greater or if both are equal.
+// function compareNumbers(a, b) {
+//     if (a > b) {
+//         console.log(a + " is greater");
+//     } else if (b > a) {
+//         console.log(b + " is greater");
+//     } else {
+//         console.log("Both numbers are equal");
+//     }
+// }
+
+// compareNumbers(5555615444, 6246489784);
+
+//  3. Logical Operators: Write a function canVote(age, hasID) that returns true only if age >= 18
+// and hasID is true
+// function canVote(age ,hasID){
+// return age >= 18 && hasID;
+// }
+// console.log(canVote(20, true));
+
+//    4. Ternary Operator: Use a ternary operator to check if a number is even or odd and print 'Even'
+// or 'Odd'.
+
+// let number = 5
+// let result = (number % 2=== 0)?"even" : "odd";
+// console.log(result);
+
+//    5. For Loop - Sum of Numbers: Write a program that prints the sum of numbers from 1 to 5
+// using a for loop.
+// let sum = 0;
+
+// for (let i = 1; i <= 5; i++) {
+//     sum = sum + i;
+// }
+
+// console.log(sum);
+
+//6. While Loop - Countdown: Write a whi
+// le loop that prints numbers from 5 down to 1.
+ 
+// let i = 5;
+//    while (i >=1){
+//     console.log(i);
+//     i--;
+//    }
+   
+//  8. For...in Loop - Print Object: Given const car = { brand: 'Toyota', model: 'Innova', year: 2020 },
+//print all keys and their values.
+
+// const car = {
+//   brand: 'Toyota',
+//   model: 'Innova',
+//   year: 2020
+// };
+
+// for (let key in car) {
+//   console.log(key + " : " + car[key]);
+// }
+
+// 9. Multiplication Table: Take a number (say 3) and print its multiplication table (3 × 1 to 3 × 10)
+//using a loop.
+// let number = 3;
+
+// for (let i = 1; i <= 10; i++) {
+//     console.log(number + " * " + i + " = " + (number * i));
+// }
+
+// 10. Sum of Odd Numbers: Write a program to calculate the sum of all odd numbers from 1 to
+// 10.
+
+// let sum = 0;
+
+// for (let i = 1; i <= 10; i++) {
+//     if (i % 2 !== 0) {
+//         sum += i;
+//     }
+// }
+
+// console.log("Sum of odd numbers:", sum);
+
+// 11. If...Else - Positive or Negative: Write a program that checks if a number is positive,
+// negative, or zero.
+
+// let number = -78
+
+// if (number > 0) {
+//     console.log("the number is positive");
+// }
+// else if (number < 0) {
+//     console.log("the number is negative");
+// }
+// else {
+//     console.log("it is zero")
+// }
+
+// 12. If...Else If - Student Grade: Write a program that prints a student's grade based on marks:
+// A, B, C, or Fail.
+
+// let marks = 90;
+
+// if (marks >= 90) {
+//     console.log("grade A");
+// }
+// else if (marks >= 75) {
+//     console.log("grade B");
+// }
+// else if (marks >= 50) {
+//     console.log("grade C");
+// }
+// else if (marks >= 33){
+//     console.log("grade D");
+// }
+// else {
+//     console.log ("Fail");
+// }
+// 1
+
+// 13.Switch - Days of the Week: Write a switch statement that prints the weekday name based
+// on a number (1 = Monday, 2 = Tuesday, etc.).
+
+// let day = 3;
+
+// switch (day) {
+//     case 1:
+//         console.log("Monday");
+//         break;
+//     case 2:
+//         console.log("Tuesday");
+//         break;
+//     case 3:
+//         console.log("Wednesday");
+//         break;
+//     case 4:
+//         console.log("Thursday");
+//         break;
+//     case 5:
+//         console.log("Friday");
+//         break;
+//     case 6:
+//         console.log("Saturday");
+//         break;
+//     case 7:
+//         console.log("Sunday");
+//         break;
+//     default:
+//         console.log("Invalid Day");
+// }
+
+// 14. If - Leap Year: Write a program to check whether a given year is a leap year or not.
+    //    let year = 2026
+    //         if (year % 4 === 0 ){
+    //           console.log("leap year");
+    //         }
+    //         else{
+    //           console.log("not a Leap Year");
+
+    //         }
+//15. String to Uppercase: Given 'hello world', print it in uppercase using toUpperCase.
+
+// let text = "hello world" ;
+// console.log(text.toUpperCase())
+
+// 16. Extract Part of a String: Use slice() to extract 'Script' from 'JavaScript' and print it.
+
+// let text = "JavaScript";
+// let part = text.slice(4);
+// console.log(part);
+
+
+// 17. Array Methods (Push & Pop): Create an array [5, 10, 15]. Use push() to add 20, pop() to
+// remove the last element, and print after each operation.
+
+// let arr = [5, 10, 15];
+//  console.log(arr);
+//  arr.push(20);
+//  console.log(arr);
+//  arr.pop();
+//  console.log(arr);
+
+// 18. Manual Array Sum (Without length): Given an array [2, 4, 6, 8, 10], find the total sum using a for loop (without using .length).
+
+// let array = [2, 4, 6, 8, 10]
+// let sum = 0;
+// for (let i =0; i<5;i++){
+//     sum = sum + array[i]
+//     }
+// console.log(sum);
+
+ // 19. Simple Callback: Write a function greet(callback) that prints 'Hello' and then calls callback()
+      // to print 'World'.
+
+    //    function greet(callback){
+    //     console.log("Hello");
+    //     callback();
+    //    }
+
+    //    function printword(){
+    //     console.log("World");
+    //    }
+    //    greet(printword);
+
+  //  20. setTimeout Example: Use setTimeout() to print 'Welcome to JavaScript' after 3 seconds
+
+    //   setTimeout(function(){
+    //     console.log("welcome to javascript");
+    //   }
+    //    ,25000);
+
+
+</script>
+</body>
+</html>
